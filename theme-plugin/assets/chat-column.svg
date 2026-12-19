@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="railFadeL" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5eead4" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#74b0ff" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#a78bfa" stop-opacity="0.16"/>
+      <stop offset="82%" stop-color="#5eead4" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#74b0ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="railFadeR" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#5eead4" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#74b0ff" stop-opacity="0.16"/>
+      <stop offset="85%" stop-color="#a78bfa" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#5eead4" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .twinkle-a { animation: agTwinkle 5.5s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .twinkle-b { animation: agTwinkle 6.8s ease-in-out 2.1s infinite; transform-box: fill-box; transform-origin: center; }
+      .drift-up  { animation: agFloat 9s ease-in-out infinite; }
+      .drift-dn  { animation: agFloat 11s ease-in-out 3.2s infinite reverse; }
+      @keyframes agTwinkle {
+        0%, 100% { opacity: 0.18; transform: scale(0.85); }
+        50%      { opacity: 0.72; transform: scale(1.18); }
+      }
+      @keyframes agFloat {
+        0%, 100% { transform: translateY(0px); }
+        50%      { transform: translateY(-14px); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .twinkle-a, .twinkle-b, .drift-up, .drift-dn { animation: none; opacity: 0.35; }
+      }
+    </style>
+  </defs>
+
+  <!-- Ultra-delicate outer column hairline guides (stretch-safe) -->
+  <rect x="0" y="40" width="1.2" height="920" fill="url(#railFadeL)"/>
+  <rect x="998.8" y="40" width="1.2" height="920" fill="url(#railFadeR)"/>
+
+  <!-- Left edge anchored starlight accents (nested aspect-preserving SVG prevents horizontal stretching) -->
+  <svg x="0" y="0" width="44" height="1000" viewBox="0 0 44 1000" preserveAspectRatio="xMinYMid slice">
+    <g class="drift-up">
+      <path class="twinkle-a" d="M12 180 L14 188 L22 190 L14 192 L12 200 L10 192 L2 190 L10 188 Z" fill="#7ce8ff"/>
+      <circle cx="12" cy="490" r="1.8" fill="#a78bfa" opacity="0.45"/>
+      <path class="twinkle-b" d="M10 760 L11.5 766 L17.5 767.5 L11.5 769 L10 775 L8.5 769 L2.5 767.5 L8.5 766 Z" fill="#74b0ff"/>
+    </g>
+  </svg>
+
+  <!-- Right edge anchored starlight accents -->
+  <svg x="956" y="0" width="44" height="1000" viewBox="0 0 44 1000" preserveAspectRatio="xMaxYMid slice">
+    <g class="drift-dn">
+      <path class="twinkle-b" d="M32 240 L33.8 247 L40.8 248.8 L33.8 250.6 L32 257.6 L30.2 250.6 L23.2 248.8 L30.2 247 Z" fill="#c4b5fd"/>
+      <circle cx="33" cy="560" r="1.8" fill="#5eead4" opacity="0.45"/>
+      <path class="twinkle-a" d="M32 820 L33.5 825.5 L39 827 L33.5 828.5 L32 834 L30.5 828.5 L25 827 L30.5 825.5 Z" fill="#7ce8ff"/>
+    </g>
+  </svg>
+</svg>

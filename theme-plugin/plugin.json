@@ -1,0 +1,7 @@
+{
+  "name": "antigravity-starlight-theme",
+  "displayName": "Antigravity 星穹少女主题",
+  "version": "1.1.0",
+  "description": "以 Antigravity 拟人角色「反重力星穹少女」为主体的深色星空主题，内置两套预设：柔和循环动态 WebP 壁纸版，以及每次打开首页自动触发的 60FPS 失重启动序列特效版。",
+  "logo": "assets/logo.png"
+}

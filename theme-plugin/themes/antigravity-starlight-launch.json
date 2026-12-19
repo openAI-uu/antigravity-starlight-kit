@@ -1,0 +1,62 @@
+{
+  "id": "antigravity-starlight-launch",
+  "label": "Antigravity 星穹 · 启动特效",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0b0e1a",
+    "foreground": "#e8eeff",
+    "primary": "#74b0ff",
+    "primaryForeground": "#090c18",
+    "codeForeground": "#7ce8ff",
+    "sidebar": "#0d1121",
+    "sidebarStrong": "#090c18",
+    "card": "#13182ce6",
+    "cardStrong": "#151b33",
+    "homeGlow": "#5eead42a",
+    "border": "#7aa8ff26",
+    "borderStrong": "#7aa8ff4d",
+    "cardBorder": "#8ab4ff30",
+    "cardBorderStrong": "#8ab4ff5e",
+    "link": "#7dd3fc",
+    "success": "#5eead4",
+    "warning": "#fcd34d",
+    "error": "#fda4af"
+  },
+  "syntax": {
+    "comment": "#8494c4",
+    "punctuation": "#96a6cf",
+    "property": "#7dd3fc",
+    "deleted": "#fda4af",
+    "inserted": "#5eead4",
+    "tag": "#81a8ff",
+    "constant": "#c4b5fd",
+    "number": "#f0abfc",
+    "string": "#67e8f9",
+    "attrName": "#a5b4fc",
+    "builtin": "#7ce8ff",
+    "operator": "#93c5fd",
+    "variable": "#e2e8ff",
+    "attrValue": "#5eead4",
+    "keyword": "#c084fc",
+    "function": "#7aa8ff",
+    "className": "#bae6fd",
+    "regex": "#fde68a"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-launch-intro.svg",
+      "rendering": "auto",
+      "opacity": 0.98
+    },
+    "chat": {
+      "src": "assets/chat-antigravity.webp",
+      "rendering": "auto",
+      "opacity": 0.28
+    },
+    "chatColumn": {
+      "src": "assets/chat-column.svg",
+      "rendering": "auto",
+      "opacity": 0.72
+    }
+  }
+}
